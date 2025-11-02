@@ -1,0 +1,223 @@
+/* --- Base Header Structure --- */
+.main-header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: white;
+}
+
+/* --- DESKTOP VIEW STRUCTURE (Default: >= 769px) --- */
+
+/* 1. Top Promotional Banner */
+.promo-banner {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+}
+.promo-text-group {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 500;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.promo-text {
+    white-space: nowrap;
+}
+
+
+/* --- 2. Main Desktop Bar (Logo, Icons, and ENG Selector) --- */
+.main-desktop-bar {
+    position: relative; /* Needed for absolute positioning of the centered logo */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Center Logo Styling */
+.main-desktop-bar .logo {
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Brand Icon (Left side) */
+.mobile-brand-icon {
+    height: 24px; 
+    width: 24px;
+    display: block;
+    z-index: 10; 
+}
+
+/* Icons and Language Selector (Right side) */
+.desktop-icons-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    z-index: 10; 
+}
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    gap: 4px;
+}
+
+
+/* --- 3. Desktop Navigation Links Bar --- */
+.desktop-nav-links {
+    display: flex; 
+    justify-content: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px; /* Separates the header from page content */
+}
+.desktop-nav-links .nav-link {
+    margin: 0 25px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.desktop-nav-links .nav-link:hover {
+    color: #666;
+}
+
+/* --- MOBILE VIEW STRUCTURE (Hidden by default) --- */
+
+/* Mobile Nav Bar (Centered Logo Mobile Look) */
+.mobile-nav-bar {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-center .logo {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.nav-icon {
+    cursor: pointer;
+    color: #000;
+}
+
+/* --- Mobile Menu Overlay Styles (Full Screen) --- */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000; 
+    z-index: 100;
+    overflow-y: auto;
+}
+.mobile-menu-content {
+    padding: 20px;
+    color: white;
+}
+.mobile-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+.mobile-menu-header .logo {
+    font-size: 28px;
+    font-weight: 900;
+}
+.close-icon {
+    cursor: pointer;
+    color: white;
+}
+.mobile-nav-list {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+}
+.mobile-nav-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+}
+.mobile-nav-list li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: block;
+}
+
+/* --- MEDIA QUERIES--- */
+
+@media (max-width: 768px) {
+
+    .main-desktop-bar,
+    .desktop-nav-links {
+        display: none !important;
+    }
+
+    .promo-text-group{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-nav-bar {
+        display: flex;
+    }
+}
+
+@media (min-width: 769px) {
+
+    .mobile-nav-bar,
+    .mobile-menu-overlay {
+        display: none !important;
+    }
+    
+    /* SHOW desktop elements (Ensuring they override mobile-nav-bar's default: none) */
+    .main-desktop-bar,
+    .desktop-nav-links {
+        display: flex;
+    }
+    /* Specific display reset for main bar */
+    .main-desktop-bar {
+        display: flex;
+    }
+    /* Specific display reset for links bar */
+    .desktop-nav-links {
+        display: flex;
+    }
+}

@@ -1,0 +1,532 @@
+/* --- Base Footer Style --- */
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 120px 20px 120px;
+    font-family: Arial, sans-serif;
+    margin-top: auto;
+    font-family: 'simplon Norm';
+}
+
+/* --- Headings and Text --- */
+.footer-heading {
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-family: Simplon Norm;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* --- Top Section Layout (Newsletter, Contact, Currency) --- */
+.footer-content-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    width: 100%;
+    gap: 40px;
+}
+
+.newsletter-column {
+    flex: 1;
+    max-width: 400px;
+}
+
+.contact-currency-column {
+    flex: 1;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: 'simplon Norm';
+    text-align: left;
+}
+
+.newsletter-signup-text {
+    font-size: 13px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 100%;
+    letter-spacing: 0px;
+    margin-bottom: 20px;
+}
+
+/* --- Newsletter Form --- */
+.newsletter-form {
+    display: flex;
+    max-width: 400px;
+    gap: 10px;
+    font-family: 'simplon Norm';
+    margin-top: 20px;
+}
+
+.newsletter-input {
+    padding: 14px 24px;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #BFC8CD;
+    flex-grow: 1;
+    margin-right: -1px;
+    transition: border-color 0.3s;
+    width: 384px;
+    height: 47px;
+    opacity: 1;
+    gap: 8px;
+    background-color: #FFFFFF;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+
+.newsletter-input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+.newsletter-input::placeholder {
+    color: #BFC8CD;
+}
+
+.newsletter-button {
+    background-color: #000;
+    color: #fff;
+    border: 1.14px solid #fff;
+    opacity: 0.3;
+    border-radius: 5px;
+    padding: 12px 25px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 184px;
+    height: 48px;
+    font-family: Simplon Norm;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.newsletter-button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* --- Contact Details --- */
+.contact-us-section {
+    font-family: 'simplon Norm';
+    text-align: left;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.contact-us-section p {
+    font-size: 16px;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 100%;
+    letter-spacing: 0px;
+    margin: 5px 0;
+    opacity: 0.9;
+    white-space: nowrap;
+}
+
+/* --- Currency Section --- */
+.currency-section {
+    text-align: left;
+}
+
+.currency-display {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 5px;
+    padding: 0;
+    margin-left: 0;
+    width: auto;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    gap: 10px;
+}
+
+.currency-display:hover {
+    opacity: 0.8;
+}
+
+.currency-code {
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0;
+    border: none;
+}
+
+.currency-note {
+    color: ffffff;
+    max-width: 200px;
+    text-align: left;
+    font-family: 'simplon Norm';
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.contact-phone,
+.contact-email {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 100%;
+    letter-spacing: 0px;
+    opacity: 0.9;
+    white-space: nowrap;
+}
+
+.star1{
+        display: none;
+    }
+
+/* --- Divider --- */
+.footer-divider {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 20px 0 30px 0;
+}
+
+/* --- Bottom Section Layout (Links & Payment) --- */
+.footer-content-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 300px; /* Ensure consistent height */
+}
+
+.links-group {
+    flex: 1;
+    max-width: 220px;
+    font-family: 'simplon Norm';
+}
+
+.footer-link {
+    display: block;
+    background: none;
+    border: none;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 8px;
+    opacity: 0.8;
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+    transition: all 0.3s;
+    font-family: 'simplon Norm';
+}
+
+.footer-link:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* --- Social Icons --- */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-icon-wrapper {
+    background: transparent;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    width: 38px;
+    height: 38px;
+}
+
+.social-icon-wrapper:hover {
+    transform: scale(1.1);
+    background-color: #fff;
+}
+
+.social-icon {
+    font-size: 20px;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.social-icon-wrapper:hover .social-icon {
+    color: #000;
+}
+
+.accepts-heading {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+/* --- Payment Icons --- */
+.payment-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.payment-icon {
+    height: 24px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.payment-icon:hover {
+    transform: scale(1.05);
+}
+
+/* --- Copyright --- */
+.copyright {
+    text-align: center;
+    color: #ffffff;
+    padding-top: 40px;
+    margin-top: 20px;
+    border-top: none;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+
+}
+
+/* --- Desktop Styles --- */
+.desktop-heading {
+    display: block;
+}
+
+.mobile-accordion-header {
+    display: none;
+}
+
+.mobile-accordion-content {
+    display: none;
+}
+
+.accordion-icon {
+    display: none;
+}
+
+.desktop-links {
+    display: block;
+}
+
+/* --- Mobile Styles --- */
+@media (max-width: 768px) {
+    .footer {
+        padding: 30px 20px 20px 20px;
+    }
+    
+    .footer-content-top {
+        flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+    }
+    
+    .newsletter-column,
+    .contact-currency-column {
+        max-width: 100%;
+        width: 100%;
+        
+    }
+
+    .newsletter-column{
+        border-bottom: 1px solid #e5e5e5;
+        padding-bottom: 20px;
+    }
+    
+    /* Keep newsletter form inline on mobile */
+    .newsletter-form {
+        flex-direction: row;
+        max-width: 100%;
+    }
+    
+    .newsletter-input {
+        width: 100%;
+        max-width: 226px;
+        flex: 1;
+    }
+    
+    .newsletter-button {
+        width: auto;
+        font-size: 16px
+    }
+    
+    .footer-content-bottom {
+        flex-direction: column;
+        gap: 0;
+        min-height: auto;
+    }
+    
+    /* Hide desktop content, show mobile accordion */
+    .desktop-heading {
+        display: none !important;
+    }
+    
+    .desktop-links {
+        display: none !important;
+    }
+    
+    .contact-us-section{
+        border-bottom: 1px solid #e5e5e5;
+        padding-bottom: 20px;
+    }
+
+    .footer-divider{
+        border-bottom: 2px solid #e5e5e5;
+    }
+
+    .currency-note{
+        display: none;
+    }
+
+    .mobile-accordion-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        padding: 15px 0;
+        border-bottom: 1px solid #333;
+        margin-bottom: 0;
+    }
+    
+    .mobile-accordion-header:last-child {
+        border-bottom: none;
+    }
+    
+    .mobile-heading {
+        margin-bottom: 0;
+        font-size: 16px;
+    }
+    
+    .accordion-icon {
+        display: block;
+        color: #fff;
+        transition: transform 0.3s ease;
+    }
+    
+    .mobile-accordion-content {
+        display: none;
+        padding: 15px 0;
+        border-bottom: 1px solid #333;
+    }
+    
+    .mobile-accordion-content.open {
+        display: block;
+    }
+    
+    .mobile-accordion-content:last-child {
+        border-bottom: none;
+    }
+    
+    .accepts-heading {
+        margin-top: 20px;
+
+        font-size: 16px;
+    }
+    
+    .payment-icons {
+        justify-content: flex-start;
+        margin-bottom: 20px;
+    }
+    
+    .links-group {
+        max-width: 100%;
+        border-bottom: 1px solid #333;
+    }
+    
+    .links-group:last-child {
+        border-bottom: none;
+    }
+
+    .contact-info {
+        flex-direction: row;
+        gap: 8px;
+        justify-content: flex-start;
+        flex-wrap: nowrap; /* Prevent wrapping */
+    }
+    
+    .contact-phone,
+    .contact-email {
+        font-size: 14px;
+        white-space: nowrap; /* Prevent text wrapping */
+    }
+    
+    .star1{
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 20px 15px 15px 15px;
+    }
+    
+    .footer-heading {
+        font-size: 16px;
+    }
+    
+    .newsletter-form {
+        flex-direction: row;
+        gap: 10px;
+    }
+    
+    
+    .social-icons {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+    
+    .payment-icons {
+        gap: 6px;
+    }
+    
+    .payment-icon {
+        height: 20px;
+    }
+    
+    .copyright {
+        padding-top: 30px;
+        margin-top: 15px;
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,154 @@
+/* --- Base Filter Sidebar Container --- */
+.filter-sidebar {
+    background-color: #fff;
+    color: #000;
+    font-family: Arial, sans-serif; 
+    padding: 0 15px 15px 0;
+    font-family: 'Simplon Norm';
+    
+    /* Desktop Scrollable Implementation */
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+    position: sticky;
+    top: 150px;
+    width: 250px;
+}
+
+/* --- Customizable Checkbox at the Top --- */
+.customizable-checkbox {
+    padding: 15px 0 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* --- Individual Filter Section Styling --- */
+.filter-section {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 15px 0;
+}
+
+
+/* --- Header (Clickable Area) --- */
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    cursor: pointer;
+    user-select: none;
+}
+
+.filter-title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.filter-title {
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    font-family: Simplon Norm;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+.filter-all {
+    text-transform: capitalize;
+    color:#252020;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+
+}
+
+.toggle-icon {
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+
+/* --- Filter Body (Content) --- */
+.filter-body {
+    padding: 15px 0 0 0;
+}
+
+/* --- Unselect All Link --- */
+.filter-action {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+}
+
+.unselect-all {
+    cursor: pointer;
+    display: inline-block;
+    color: #BFC8CD;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+}
+
+.unselect-all:hover {
+    color: #000;
+}
+
+/* --- Checkbox Labels --- */
+.filter-option-label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+.filter-option-label:hover {
+    color: #333;
+}
+
+.filter-option-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 12px;
+    cursor: pointer;
+    accent-color: #000;
+}
+
+.checkbox-text {
+    text-transform: uppercase;
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+/* --- Placeholder for sections that just show "All" --- */
+.filter-all-placeholder {
+    height: 10px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .filter-sidebar {
+        width: 100%;
+        position: static;
+        max-height: none;
+        padding: 0;
+    }
+    
+    .filter-section {
+        padding: 12px 0;
+    }
+}
