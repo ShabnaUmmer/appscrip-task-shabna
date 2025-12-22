@@ -1,70 +1,108 @@
-# Getting Started with Create React App
+## METTA MUSE - Product Listing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive e-commerce product listing page built with React.js that provides an intuitive shopping experience with advanced filtering and sorting capabilities.
 
-## Available Scripts
+**Project Overview**
 
-In the project directory, you can run:
+This project is a fully functional Product Listing Page (PLP) that simulates a real e-commerce shopping experience. Users can browse products, apply various filters, sort results, and search for specific items across different device sizes. The entire application is built with a mobile-first approach, ensuring optimal usability on every screen.
 
-### `npm start`
+**Key Features**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. Advanced Filtering System
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Filter by category (Men, Women, Baby & Kids)
+Customizable products filter
+Real-time filter updates
 
-### `npm test`
+2. Smart Sorting Options
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Recommended (default)
+Newest First
+Most Popular
+Price: High to Low
+Price: Low to High
 
-### `npm run build`
+3. Fully Responsive Design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Desktop (1200px+)
+Tablet (768px - 1199px)
+Mobile (320px - 767px)
+Mobile-first approach
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. Enhanced User Experience
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Clean, modern interface
+Smooth hover animations
+Loading states
+Error handling
+Wishlist functionality
+Search integration
 
-### `npm run eject`
+6.  Installation & Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Prerequisites
+Node.js (version 14 or higher)
+npm or yarn package manager
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Install dependencies
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Start the development server
+npm start
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Open the browser
+Navigate to http://localhost:3000 to view the application.
 
-## Learn More
+7. Component Details
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Header Component
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Responsive navigation with mobile hamburger menu
+Search functionality
+Shopping cart and wishlist icons
+Language selector
 
-### Code Splitting
+- Filters Component
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Collapsible filter sections
+Checkbox and range inputs
+"Unselect all" functionality
+Mobile-optimized accordion design
 
-### Analyzing the Bundle Size
+- ProductCard Component
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Product image with loading states
+Product title and details
+Wishlist toggle
+Pricing information
+Hover animations
 
-### Making a Progressive Web App
+- Footer Component
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Newsletter subscription
+Contact information
+Social media links
+Payment method icons
+Mobile-optimized accordion layout
 
-### Advanced Configuration
+8. API Integration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The project integrates with the Fake Store API to fetch real product data 
 
-### Deployment
+9. Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Deploying to Netlify
+Build the project: npm run build
+Drag the build folder to Netlify, or connect your GitHub repository for automatic deployments.
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+10. SEO Optimization
+
+The codebase adheres to modern SEO practices to ensure high visibility:
+Semantic HTML structure
+Schema.org markup (Product schema)
+Meta tags and descriptions
+Alt text for all product images
+Responsive design (mobile-friendliness)
+Optimized loading times
+
